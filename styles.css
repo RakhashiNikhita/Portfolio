@@ -1,0 +1,51 @@
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+}
+
+nav {
+    background-color: #8d3b72;
+}
+
+.nav-link {
+    border-bottom: 2px solid transparent;
+}
+
+.nav-link:hover {
+    border-bottom: 2px solid grey;
+}
+
+.active {
+    border-bottom: 2px solid white;
+}
+
+.s-color {
+    background-color: white;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+body{
+    background-color: #E3D8F1;
+    margin-bottom: 150px;
+}
+
+.footer{
+    background-color: #8d3b72;
+    z-index: 9999;
+    position: fixed;
+    bottom: 0;
+    color: white;
+}
+
+.footer a{
+    color: white;
+}
+
+.footer ul{
+    margin: 0;
+}
